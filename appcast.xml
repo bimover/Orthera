@@ -1,39 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:orthera="https://www.bimover.ch/xmlns/orthera">
    <channel>
       <title>Orthera</title>
       <link>https://www.bimover.ch/updates/orthera/appcast.xml</link>
-      <description>Orthera, Archicad add-on for Archicad 28, 29 and 30 (macOS and Windows)</description>
+      <description>Update feed for the Orthera Archicad add-on</description>
       <language>de</language>
       <item>
-         <title>Orthera 1.1.0</title>
-         <pubDate>Sun, 25 Oct 2026 09:05:45 -0000</pubDate>
-         <enclosure url="https://github.com/bimover/Orthera/releases/download/v1.1.0/Orthera-mac.zip"
-                    sparkle:version="1.1.0" sparkle:shortVersionString="1.1.0" sparkle:os="macos"
-                    length="4562544" type="application/octet-stream"/>
-         <enclosure url="https://github.com/bimover/Orthera/releases/download/v1.1.0/Orthera-windows.zip"
-                    sparkle:version="1.1.0" sparkle:shortVersionString="1.1.0" sparkle:os="windows"
-                    length="2542347" type="application/octet-stream"/>
+         <title>Orthera 1.2.1 (Windows, Archicad 28, 29, 30)</title>
+         <pubDate>Wed, 02 Dec 2026 07:53:23 -0000</pubDate>
+         <enclosure url="https://github.com/bimover/Orthera/releases/download/v1.2.1/Orthera-1.2.1-windows-AC28-29-30.zip"
+                    sparkle:version="1.2.1" sparkle:os="windows"
+                    orthera:acVersions="28 29 30"
+                    length="3075692" type="application/octet-stream"/>
       </item>
       <item>
-         <title>Orthera 1.0.1</title>
-         <pubDate>Sun, 25 Oct 2026 09:05:45 -0000</pubDate>
-         <enclosure url="https://github.com/bimover/Orthera/releases/download/v1.0.1/Orthera-mac.zip"
-                    sparkle:version="1.0.1" sparkle:shortVersionString="1.0.1" sparkle:os="macos"
-                    length="17620768" type="application/octet-stream"/>
-         <enclosure url="https://github.com/bimover/Orthera/releases/download/v1.0.1/Orthera-windows.zip"
-                    sparkle:version="1.0.1" sparkle:shortVersionString="1.0.1" sparkle:os="windows"
-                    length="9466228" type="application/octet-stream"/>
-      </item>
-      <item>
-         <title>Orthera 1.0.0</title>
-         <pubDate>Sun, 25 Oct 2026 09:05:45 -0000</pubDate>
-         <enclosure url="https://github.com/bimover/Orthera/releases/download/v1.0.0/Orthera-mac.zip"
-                    sparkle:version="1.0.0" sparkle:shortVersionString="1.0.0" sparkle:os="macos"
-                    length="17572363" type="application/octet-stream"/>
-         <enclosure url="https://github.com/bimover/Orthera/releases/download/v1.0.0/Orthera-windows.zip"
-                    sparkle:version="1.0.0" sparkle:shortVersionString="1.0.0" sparkle:os="windows"
-                    length="9451565" type="application/octet-stream"/>
+         <title>Orthera 1.2.1 (macOS, Archicad 28, 29, 30)</title>
+         <pubDate>Wed, 02 Dec 2026 07:53:23 -0000</pubDate>
+         <enclosure url="https://github.com/bimover/Orthera/releases/download/v1.2.1/Orthera-1.2.1-mac-AC28-29-30.zip"
+                    sparkle:version="1.2.1" sparkle:os="macos"
+                    orthera:acVersions="28 29 30"
+                    length="5287918" type="application/octet-stream"/>
       </item>
    </channel>
 </rss>
